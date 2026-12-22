@@ -33,7 +33,11 @@ export ANDROID_HOME=/path/to/android-sdk
 
 ### Obtainium
 
-[![Get it on Obtainium](https://raw.githubusercontent.com/ImranR98/Obtainium/refs/heads/main/assets/graphics/badge_obtainium.png)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/warelock2/entersend)
+<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/warelock2/entersend">
+  <img src="https://raw.githubusercontent.com/ImranR98/Obtainium/refs/heads/main/assets/graphics/badge_obtainium.png"
+       alt="Get it on Obtainium"
+       width="150">
+</a>
 
 ### Local/ADB
 
