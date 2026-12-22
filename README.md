@@ -15,10 +15,6 @@ I wrote this app because I was using `scrcpy` to use my PC keyboard to type in a
 - **Lightweight:** Minimal footprint accessibility service.
 - **Compose-aware:** Handles Jetpack Compose UI trees where the send button label sits on a non-clickable leaf node.
 
-## Installation
-
-[Add to Obtainium](obtainium://add/https://github.com/warelock2/entersend)
-
 ## Building
 
 ### Prerequisites
@@ -34,6 +30,14 @@ export ANDROID_HOME=/path/to/android-sdk
 ```
 
 ## Installation
+
+### Obtainium
+
+1. Install the Obtainium app
+1. Click this link: [Add to Obtainium](obtainium://add/https://github.com/warelock2/entersend)
+
+### Local/ADB
+
 1. Build the APK or download it from releases.
 2. Install via ADB: `adb install -r entersend-vX.Y.Z.apk`
 3. Open Android Settings → Accessibility → EnterSend and enable the service.
