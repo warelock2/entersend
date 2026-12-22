@@ -33,8 +33,7 @@ export ANDROID_HOME=/path/to/android-sdk
 
 ### Obtainium
 
-1. Install the Obtainium app
-1. Click this link: [Add to Obtainium](obtainium://add/https://github.com/warelock2/entersend)
+[![Get it on Obtainium](assets/obtainium-badge.png)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/warelock2/entersend)
 
 ### Local/ADB
 
