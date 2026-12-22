@@ -15,7 +15,7 @@ class EnterSendAccessibilityService : AccessibilityService() {
 
     override fun onAccessibilityEvent(event: AccessibilityEvent) {
         val packageName = event.packageName?.toString() ?: return
-        if (packageName != "org.thoughtcrime.securesms" && packageName != "com.android.messaging") return
+        if (packageName != "org.thoughtcrime.securesms" && packageName != "com.android.messaging" && packageName != "com.facebook.orca") return
 
         Log.d(TAG, "Event type: ${event.eventType}, pkg: $packageName, text: ${event.text}")
 

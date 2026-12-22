@@ -4,5 +4,5 @@
     android:accessibilityFeedbackType="feedbackGeneric"
     android:accessibilityFlags="flagDefault|flagRetrieveInteractiveWindows|flagRequestFilterKeyEvents"
     android:canRetrieveWindowContent="true"
-    android:packageNames="org.thoughtcrime.securesms,com.android.messaging"
+    android:packageNames="org.thoughtcrime.securesms,com.android.messaging,com.facebook.orca"
     android:notificationTimeout="100" />
